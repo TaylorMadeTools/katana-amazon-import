@@ -1,0 +1,42 @@
+{
+  "name": "Katana - Amazon Order Import",
+  "short_name": "Katana Amazon Import",
+  "description": "Import Amazon business reports into Katana MRP with automated order creation and fulfillment tracking.",
+  "version": "1.0.1",
+  "manifest_version": 3,
+  "author": "TaylorMade Tools",
+  "minimum_chrome_version": "88",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.katanamrp.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "api/*.js",
+        "utils/*.js"
+      ],
+      "matches": ["https://*.katanamrp.com/*"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/TMT-16.png",
+      "32": "images/TMT-32.png",
+      "48": "images/TMT-48.png",
+      "128": "images/TMT-128.png"
+    }
+  },
+  "icons": {
+    "16": "images/TMT-16.png",
+    "32": "images/TMT-32.png",
+    "48": "images/TMT-48.png",
+    "128": "images/TMT-128.png"
+  }
+}
